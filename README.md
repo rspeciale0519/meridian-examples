@@ -7,7 +7,7 @@ Meridian is a read-only, pay-per-call HTTP API from MioDio LLC. It returns twelv
 - Terms: <https://meridian.miodiollc.com/terms>
 - Machine-readable discovery: <https://meridian.miodiollc.com/.well-known/x402> · [/openapi.json](https://meridian.miodiollc.com/openapi.json) · [/llms.txt](https://meridian.miodiollc.com/llms.txt)
 
-`https://workers.miodiollc.com` still works permanently with no redirect, so existing integrations do not need to change.
+The live API is `https://meridian.miodiollc.com`. `https://workers.miodiollc.com` is a deprecated legacy address. Unpaid GET/HEAD `/v1/*` already 308 to meridian. Starting 10 Dec 2026 the old host is planned to 308 all `/v1/*` except OPTIONS, including paid POST. Use `https://meridian.miodiollc.com`. Do not follow redirects when paying.
 
 > Data only. Not financial, legal, investment, security or compliance advice. Reads are best-effort and point-in-time and can be stale or partial. Always verify on-chain. Meridian never holds your keys or signs your transactions, and never moves your funds.
 
